@@ -1,0 +1,91 @@
+/* fonte do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: #fff5f8;
+    color: #5d4037;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* Título Principal */
+h1 {
+    background-color: #ffb74d;
+    color: white;
+    padding: 40px 20px;
+    font-size: 3rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.hero {
+    padding: 50px 20px;
+    background-color: #ffffff;
+}
+
+.hero img {
+    max-width: 400px;
+    width: 100%;
+    border-radius: 50px;
+    margin-top: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Conteúdo Central */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.historia {
+    background: #e1f5fe;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 50px;
+}
+
+/* Grid de Cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    border-bottom: 5px solid #ffccbc;
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+/*Efeito de flutuar ao passar o mouse*/
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #f06292;
+    margin-bottom: 10px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #8d6e63;
+}
